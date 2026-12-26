@@ -1,0 +1,42 @@
+# Vivado generated directories
+.Xil/
+*.cache/
+*.gen/
+*.hw/
+*.ip_user_files/
+*.runs/
+*.sim/
+*.ioplanning/
+*.hbs/
+
+# Vivado logs, journals, and runtime files
+*.jou
+*.log
+*.str
+dfx_runtime.txt
+vivado*.zip
+vivado_*.backup.*
+
+# Simulation and waveform outputs
+*.wdb
+*.vcd
+*.pb
+*.rlx
+*.sdb
+
+# Synthesis / implementation checkpoints and outputs
+*.dcp
+*.bit
+*.bin
+*.ltx
+*.rpt
+*.mmi
+*.rpx
+**/utils_1/imports/
+
+# OS / Editor files
+.DS_Store
+Thumbs.db
+desktop.ini
+*.swp
+*~
